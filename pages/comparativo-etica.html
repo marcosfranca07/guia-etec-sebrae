@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 · Comparativo & Uso Ético | Guia IA | Etec Sebrae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/portal.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span>GUIA IA // ETEC DS</span>
+      </a>
+      <div class="nav-tabs">
+        <a href="ia-tradicional.html" class="nav-tab">01. IA Tradicional</a>
+        <a href="ia-generativa.html" class="nav-tab">02. IA Generativa</a>
+        <a href="comparativo-etica.html" class="nav-tab active">03. Comparativo & Ética</a>
+        <a href="carta-ingressantes.html" class="nav-tab">04. Carta 2027</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="page-hero">
+      <span class="badge">SÍNTESE TÉCNICA & RESPONSABILIDADE</span>
+      <h1>Comparação entre as Abordagens & Uso Ético</h1>
+      <p>Quando escolher cada tipo de Inteligência Artificial em projetos de software e quais regras seguir para usar a tecnologia com ética na Etec.</p>
+    </header>
+
+    <!-- Tabela Comparativa -->
+    <section class="section-block">
+      <h2 class="section-title">Tabela Comparativa: Tradicional vs. Generativa</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Critério</th>
+              <th>IA Tradicional (Analítica)</th>
+              <th>IA Generativa (Criativa)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Objetivo Principal</strong></td>
+              <td>Analisar, classificar e prever resultados com base em padrões.</td>
+              <td>Criar conteúdos novos e originais (texto, código, imagem, áudio).</td>
+            </tr>
+            <tr>
+              <td><strong>Tipo de Entrada</strong></td>
+              <td>Dados estruturados (tabelas, números, histórico de sensores).</td>
+              <td>Linguagem natural (perguntas, comandos/prompts, imagens).</td>
+            </tr>
+            <tr>
+              <td><strong>Saída Gerada</strong></td>
+              <td>Uma categoria, probabilidade ou decisão lógica (Sim/Não).</td>
+              <td>Um artefato completo (um programa em Java, um artigo, um layout).</td>
+            </tr>
+            <tr>
+              <td><strong>Versatilidade</strong></td>
+              <td>Especializada em uma única tarefa para a qual foi treinada.</td>
+              <td>Generalista: resolve dezenas de tarefas diferentes no mesmo chat.</td>
+            </tr>
+            <tr>
+              <td><strong>Exemplo Prático</strong></td>
+              <td>Detectar fraude em cartão de crédito ou filtrar spam.</td>
+              <td>Explicar um erro de SQL ou gerar protótipo HTML/CSS.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Gráfico SVG Comparativo -->
+      <div class="diagram-box">
+        <svg viewBox="0 0 820 210" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <text x="20" y="28" fill="#fafafa" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700">PERFIL DE CAPACIDADE POR EIXO TÉCNICO</text>
+          
+          <!-- Legenda -->
+          <rect x="540" y="16" width="14" height="14" rx="3" fill="#38bdf8"/>
+          <text x="560" y="28" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="12">IA Tradicional</text>
+          <rect x="665" y="16" width="14" height="14" rx="3" fill="#a855f7"/>
+          <text x="685" y="28" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="12">IA Generativa</text>
+
+          <!-- Barra 1 -->
+          <text x="20" y="68" fill="#e4e4e7" font-family="Inter, sans-serif" font-size="13">Previsão Numérica</text>
+          <rect x="210" y="54" width="520" height="10" rx="5" fill="#38bdf8"/>
+          <rect x="210" y="68" width="260" height="10" rx="5" fill="#a855f7"/>
+
+          <!-- Barra 2 -->
+          <text x="20" y="118" fill="#e4e4e7" font-family="Inter, sans-serif" font-size="13">Criação de Conteúdo</text>
+          <rect x="210" y="104" width="90" height="10" rx="5" fill="#38bdf8"/>
+          <rect x="210" y="118" width="560" height="10" rx="5" fill="#a855f7"/>
+
+          <!-- Barra 3 -->
+          <text x="20" y="168" fill="#e4e4e7" font-family="Inter, sans-serif" font-size="13">Flexibilidade de Tarefas</text>
+          <rect x="210" y="154" width="150" height="10" rx="5" fill="#38bdf8"/>
+          <rect x="210" y="168" width="540" height="10" rx="5" fill="#a855f7"/>
+        </svg>
+        <p class="diagram-caption">FIGURA 3.1 — COMPARAÇÃO VISUAL DE FORÇAS ENTRE MODELOS ANALÍTICOS E GENERATIVOS</p>
+      </div>
+    </section>
+
+    <!-- Uso Ético e Responsável -->
+    <section class="section-block">
+      <h2 class="section-title">4 Pilares do Uso Ético e Responsável</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. Copiloto, nunca Piloto Automático</h3>
+          <p>Use a IA para tirar dúvidas, revisar textos e entender a lógica de um código. Nunca entregue um trabalho copiado sem ler e compreender cada linha — na hora da apresentação ou prova prática, você precisará saber explicar o que fez.</p>
+        </div>
+        <div class="card">
+          <h3>2. Validação Crítica das Fontes</h3>
+          <p>Sempre desconfie de dados estatísticos, datas e citações geradas por IA. Confira as informações nas documentações oficiais (MDN, Oracle, W3C) e nos materiais fornecidos pelos professores da Etec.</p>
+        </div>
+        <div class="card">
+          <h3>3. Transparência e Autoria</h3>
+          <p>Sempre declare quando e como utilizou ferramentas de IA em trabalhos escolares ou projetos profissionais, especificando qual foi a sua parte de curadoria, edição e validação.</p>
+        </div>
+        <div class="card">
+          <h3>4. Segurança e Privacidade de Dados</h3>
+          <p>Nunca insira senhas, chaves de API, documentos pessoais (RG/CPF) ou dados confidenciais de clientes em prompts de plataformas públicas de Inteligência Artificial.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-nav-footer">
+      <a href="ia-generativa.html" class="btn-nav">← Anterior: 02. IA Generativa</a>
+      <a href="carta-ingressantes.html" class="btn-nav primary">Próximo: 04. Carta aos Ingressantes →</a>
+    </div>
+  </main>
+
+  <footer class="ai-declaration-footer">
+    <div class="declaration-inner">
+      <div class="declaration-header">
+        <span>DECLARAÇÃO OBRIGATÓRIA DE USO DE IA EM TRABALHOS PITIC</span>
+        <button class="copy-btn" id="copyDeclarationBtn">COPIAR TEXTO</button>
+      </div>
+      <p class="declaration-text" id="declarationText">
+        Neste trabalho usei Google Gemini para pesquisar, estruturar os tópicos técnicos sobre IA Tradicional e Generativa e revisar a clareza da carta aos ingressantes, e validei a precisão dos conceitos, editei os exemplos e redigi minhas experiências pessoais no curso, nas seções do Tema 1, Tema 2 e na Carta aos Ingressantes, conferindo as informações com os requisitos da atividade e o conteúdo visto em aula no período de 30/11/2026 a 01/12/2026.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../js/portal.js"></script>
+</body>
+</html>
