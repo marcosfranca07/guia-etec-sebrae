@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia IA | Etec Sebrae | Etec Sebrae — DS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/intro.css">
+</head>
+<body>
+
+  <main class="intro-stage" id="introStage">
+    <!-- Top bar minimalista -->
+    <header class="intro-header">
+      <span class="mono-tag">ETEC SEBRAE // DS 2027</span>
+      <span class="mono-tag">PITIC · 4º BIMESTRE</span>
+    </header>
+
+    <!-- Palco 3D com Cristal Facetado -->
+    <section class="crystal-arena" id="crystalArena">
+      <div class="ambient-glow"></div>
+      
+      <div class="crystal-wrapper" id="crystalWrapper">
+        <svg class="crystal-svg" viewBox="0 0 320 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="facetTopLeft" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
+              <stop offset="100%" stop-color="#0284c7" stop-opacity="0.2"/>
+            </linearGradient>
+            <linearGradient id="facetTopRight" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#a855f7" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.15"/>
+            </linearGradient>
+            <linearGradient id="facetCenter" x1="0.5" y1="0" x2="0.5" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45"/>
+              <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#6366f1" stop-opacity="0.4"/>
+            </linearGradient>
+            <linearGradient id="facetBottom" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0f172a" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#1e293b" stop-opacity="0.5"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Facetas externas e internas do cristal -->
+          <polygon points="160,18 65,125 160,155" fill="url(#facetTopLeft)" stroke="rgba(255,255,255,0.4)" stroke-width="1.2"/>
+          <polygon points="160,18 255,125 160,155" fill="url(#facetTopRight)" stroke="rgba(255,255,255,0.4)" stroke-width="1.2"/>
+          <polygon points="65,125 45,235 160,155" fill="url(#facetBottom)" stroke="rgba(56,189,248,0.35)" stroke-width="1"/>
+          <polygon points="255,125 275,235 160,155" fill="url(#facetBottom)" stroke="rgba(168,85,247,0.35)" stroke-width="1"/>
+          <polygon points="160,155 45,235 160,362" fill="url(#facetTopLeft)" stroke="rgba(255,255,255,0.25)" stroke-width="1.2"/>
+          <polygon points="160,155 275,235 160,362" fill="url(#facetTopRight)" stroke="rgba(255,255,255,0.25)" stroke-width="1.2"/>
+          
+          <!-- Núcleo prismático -->
+          <polygon points="160,55 105,155 160,295 215,155" fill="url(#facetCenter)" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+          <line x1="160" y1="18" x2="160" y2="362" stroke="rgba(255,255,255,0.3)" stroke-width="1" stroke-dasharray="4 4"/>
+          <line x1="65" y1="125" x2="255" y2="125" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="intro-copy">
+        <p class="eyebrow">GUIA DE INTELIGÊNCIA ARTIFICIAL & BOAS-VINDAS</p>
+        <h1 class="hero-title">Ingressantes <span>2027</span></h1>
+        <p class="hero-sub">Desenvolvimento de Sistemas </p>
+
+        <!-- Preloader / Botão de Entrada -->
+        <div class="loader-box" id="loaderBox">
+          <div class="loader-meta">
+            <span id="loaderStatus">INICIALIZANDO MÓDULOS DE IA...</span>
+            <span id="loaderPercent">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+        <a href="pages/ia-tradicional.html" class="enter-btn hidden" id="enterBtn">
+          <span>ACESSAR PORTAL DO TUTORIAL</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M13 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <footer class="intro-footer">
+      <span>MOVA O CURSOR PARA INTERAGIR COM O NÚCLEO 3D</span>
+      <span>POR MARCOS FRANCA · 1º DS</span>
+    </footer>
+  </main>
+
+  <script src="js/intro.js"></script>
+</body>
+</html>
