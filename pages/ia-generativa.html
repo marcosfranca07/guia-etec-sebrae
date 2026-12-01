@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 · IA Generativa | Guia IA | Etec Sebrae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/portal.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span>GUIA IA // ETEC DS</span>
+      </a>
+      <div class="nav-tabs">
+        <a href="ia-tradicional.html" class="nav-tab">01. IA Tradicional</a>
+        <a href="ia-generativa.html" class="nav-tab active">02. IA Generativa</a>
+        <a href="comparativo-etica.html" class="nav-tab">03. Comparativo & Ética</a>
+        <a href="carta-ingressantes.html" class="nav-tab">04. Carta 2027</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="page-hero">
+      <span class="badge">TEMA 2 · FUNDAMENTOS DE CRIAÇÃO</span>
+      <h1>Inteligência Artificial Generativa</h1>
+      <p>Entenda como redes neurais profundas aprendem padrões da linguagem humana, código e imagens para gerar conteúdos inéditos a partir de comandos de texto.</p>
+    </header>
+
+    <!-- Conceito -->
+    <section class="section-block">
+      <h2 class="section-title">Conceito e Características Principais</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>O que é IA Generativa?</h3>
+          <p>É uma categoria da Inteligência Artificial baseada em modelos de <strong>Aprendizado Profundo (Deep Learning)</strong> e arquiteturas como <em>Transformers</em>. Ao ser treinada com bilhões de textos, códigos e imagens, a IA aprende a estrutura por trás desses dados para <strong>sintetizar material novo</strong> a partir de um comando do usuário (<em>prompt</em>).</p>
+        </div>
+        <div class="card">
+          <h3>Para que serve na prática?</h3>
+          <ul>
+            <li><strong>Desenvolvimento de Software:</strong> Gerar funções, explicar erros de compilação e criar testes automatizados.</li>
+            <li><strong>Produção de Conteúdo:</strong> Redigir resumos, traduzir idiomas e estruturar apresentações.</li>
+            <li><strong>Design e Multimídia:</strong> Criar ilustrações, protótipos visuais, trilhas sonoras e narrações em áudio.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como a IA cria conteúdos + Ilustrações SVG -->
+    <section class="section-block">
+      <h2 class="section-title">Como a IA cria Textos, Códigos e Imagens?</h2>
+      <p style="color: var(--muted); margin-bottom: 1.5rem;">A IA não possui consciência nem "entende" o mundo como humanos; ela opera por meio de <strong>cálculos estatísticos e probabilidade</strong>:</p>
+
+      <div class="diagram-box">
+        <svg viewBox="0 0 820 220" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Linha 1: LLM / Texto e Código -->
+          <text x="20" y="30" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">A) GERAÇÃO DE TEXTO E CÓDIGO (LLMs & TOKENS)</text>
+          <rect x="20" y="45" width="210" height="55" rx="8" fill="#18181f" stroke="#38bdf8"/>
+          <text x="125" y="77" fill="#fafafa" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">Prompt: "Crie um loop em Java"</text>
+
+          <path d="M235 72 H285" stroke="#38bdf8" stroke-width="2"/>
+          <polygon points="285,67 295,72 285,77" fill="#38bdf8"/>
+
+          <rect x="300" y="45" width="230" height="55" rx="8" fill="#18181f" stroke="#a855f7"/>
+          <text x="415" y="70" fill="#fafafa" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">Quebra em Tokens + Probabilidade</text>
+          <text x="415" y="88" fill="#a855f7" font-family="JetBrains Mono, monospace" font-size="11" text-anchor="middle">[for] [ ( ] [int] [ i=0 ] ...</text>
+
+          <path d="M535 72 H585" stroke="#22c55e" stroke-width="2"/>
+          <polygon points="585,67 595,72 585,77" fill="#22c55e"/>
+
+          <rect x="600" y="45" width="200" height="55" rx="8" fill="#18181f" stroke="#22c55e"/>
+          <text x="700" y="77" fill="#fafafa" font-family="JetBrains Mono, monospace" font-size="12" text-anchor="middle">for(int i=0; i&lt;10; i++)</text>
+
+          <!-- Linha 2: Difusão de Imagem -->
+          <text x="20" y="135" fill="#a855f7" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">B) GERAÇÃO DE IMAGEM (MODELOS DE DIFUSÃO)</text>
+          <rect x="20" y="150" width="210" height="55" rx="8" fill="#18181f" stroke="#71717a"/>
+          <text x="125" y="182" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">1. Ruído Visual Aleatório</text>
+
+          <path d="M235 177 H285" stroke="#a855f7" stroke-width="2"/>
+          <polygon points="285,172 295,177 285,182" fill="#a855f7"/>
+
+          <rect x="300" y="150" width="230" height="55" rx="8" fill="#18181f" stroke="#a855f7"/>
+          <text x="415" y="182" fill="#fafafa" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">2. Remoção Guiada pelo Prompt</text>
+
+          <path d="M535 177 H585" stroke="#22c55e" stroke-width="2"/>
+          <polygon points="585,172 595,177 585,182" fill="#22c55e"/>
+
+          <rect x="600" y="150" width="200" height="55" rx="8" fill="#18181f" stroke="#22c55e"/>
+          <text x="700" y="182" fill="#fafafa" font-family="Inter, sans-serif" font-size="13" text-anchor="middle">3. Imagem Final Nítida</text>
+        </svg>
+        <p class="diagram-caption">FIGURA 2.1 — PREVISÃO PROBABILÍSTICA DE TOKENS (LLMs) E PROCESSO DE DIFUSÃO REVERSA (IMAGENS)</p>
+      </div>
+    </section>
+
+    <!-- Ferramentas Disponíveis Atualmente -->
+    <section class="section-block">
+      <h2 class="section-title">Exemplos de Ferramentas Disponíveis Atualmente</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Texto, Pesquisa e Estudo</h3>
+          <ul>
+            <li><strong>Google Gemini:</strong> Integrado ao ecossistema Google, excelente para pesquisa, resumo e análise multimodal.</li>
+            <li><strong>ChatGPT (OpenAI):</strong> Referência em conversação, escrita criativa e resolução de problemas.</li>
+            <li><strong>Claude & Copilot:</strong> Muito fortes para leitura de documentos extensos e produtividade no Office.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Programação (Foco em DS)</h3>
+          <ul>
+            <li><strong>GitHub Copilot:</strong> Sugere linhas e blocos inteiros de código em tempo real dentro do VS Code.</li>
+            <li><strong>Cursor & Codeium:</strong> Editores e extensões que entendem todo o repositório do projeto para refatorar código.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Imagem, Áudio e Vídeo</h3>
+          <ul>
+            <li><strong>Imagem:</strong> Midjourney, DALL-E, Adobe Firefly e Estúdio Mágico do Canva.</li>
+            <li><strong>Áudio & Vídeo:</strong> ElevenLabs (síntese de voz), Suno (músicas) e Sora / Runway (vídeos).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefícios vs Limitações e Riscos -->
+    <section class="section-block">
+      <h2 class="section-title">Benefícios vs. Limitações e Riscos</h2>
+      <div class="grid-2">
+        <div class="card pros-card">
+          <h3>Benefícios (Pontos Positivos)</h3>
+          <ul>
+            <li><strong>Aumento de produtividade:</strong> Automatiza tarefas repetitivas e acelera protótipos.</li>
+            <li><strong>Tutoria personalizada 24/7:</strong> Explica matérias complexas de várias formas diferentes até você dominar o assunto.</li>
+            <li><strong>Desbloqueio criativo:</strong> Gera ideias iniciais para layouts, nomes de projetos e arquitetura de sistemas.</li>
+          </ul>
+        </div>
+        <div class="card cons-card">
+          <h3>Limitações e Riscos (Pontos Negativos)</h3>
+          <ul>
+            <li><strong>Alucinações:</strong> A IA pode inventar fatos, bibliotecas inexistentes ou códigos com bugs graves afirmando que estão certos.</li>
+            <li><strong>Viés algorítmico:</strong> Pode reproduzir preconceitos presentes nos dados públicos usados no treinamento.</li>
+            <li><strong>Direitos autorais e Privacidade:</strong> Risco de vazamento de dados sensíveis se você colar senhas ou códigos privados no chat.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-nav-footer">
+      <a href="ia-tradicional.html" class="btn-nav">← Anterior: 01. IA Tradicional</a>
+      <a href="comparativo-etica.html" class="btn-nav primary">Próximo: 03. Comparativo & Ética →</a>
+    </div>
+  </main>
+
+  <footer class="ai-declaration-footer">
+    <div class="declaration-inner">
+      <div class="declaration-header">
+        <span>DECLARAÇÃO OBRIGATÓRIA DE USO DE IA EM TRABALHOS PITIC</span>
+        <button class="copy-btn" id="copyDeclarationBtn">COPIAR TEXTO</button>
+      </div>
+      <p class="declaration-text" id="declarationText">
+        Neste trabalho usei Google Gemini para pesquisar, estruturar os tópicos técnicos sobre IA Tradicional e Generativa e revisar a clareza da carta aos ingressantes, e validei a precisão dos conceitos, editei os exemplos e redigi minhas experiências pessoais no curso, nas seções do Tema 1, Tema 2 e na Carta aos Ingressantes, conferindo as informações com os requisitos da atividade e o conteúdo visto em aula no período de 30/11/2026 a 01/12/2026.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../js/portal.js"></script>
+</body>
+</html>
