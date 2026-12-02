@@ -381,3 +381,27 @@ tr:last-child td {
     text-align: center;
   }
 }
+
+/* Links e Tags da Aba de Fontes */
+.source-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.82rem;
+  transition: opacity 0.2s ease;
+}
+
+.source-link:hover {
+  text-decoration: underline;
+  opacity: 0.85;
+}
+
+.source-tag {
+  display: inline-block;
+  margin-top: 1rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--accent-purple);
+}
